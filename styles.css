@@ -1,0 +1,130 @@
+/* FB Page Reactor Inviter — floating panel styles. All scoped to #fri-* ids. */
+#fri-panel {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  width: 300px;
+  background: #fff;
+  color: #1c1e21;
+  border: 1px solid #dadde1;
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  z-index: 2147483647;
+  overflow: hidden;
+}
+
+#fri-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background: #f0f2f5;
+  border-bottom: 1px solid #dadde1;
+}
+#fri-title { font-weight: 700; flex: 1; }
+#fri-collapse {
+  cursor: pointer;
+  font-weight: 700;
+  width: 20px;
+  height: 20px;
+  line-height: 18px;
+  text-align: center;
+  border-radius: 6px;
+  user-select: none;
+}
+#fri-collapse:hover { background: #e4e6eb; }
+
+.fri-badge {
+  color: #fff;
+  background: #65676b;
+  border-radius: 999px;
+  padding: 2px 9px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+#fri-body { padding: 12px; }
+#fri-panel.fri-collapsed #fri-body { display: none; }
+
+.fri-stats {
+  margin-bottom: 10px;
+  padding: 8px;
+  background: #f7f8fa;
+  border-radius: 8px;
+  text-align: center;
+}
+.fri-sub {
+  margin-top: 4px;
+  font-size: 10px;
+  color: #8a8d91;
+}
+
+#fri-start {
+  width: 100%;
+  padding: 9px;
+  border: 0;
+  border-radius: 8px;
+  background: #1877f2;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+}
+#fri-start:hover { filter: brightness(0.95); }
+
+.fri-hint {
+  margin: 8px 0;
+  color: #65676b;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+#fri-settings { margin: 8px 0; }
+#fri-settings summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #1877f2;
+  outline: none;
+}
+.fri-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+.fri-grid label {
+  display: flex;
+  flex-direction: column;
+  font-size: 11px;
+  color: #65676b;
+  gap: 3px;
+}
+.fri-grid input {
+  padding: 5px 6px;
+  border: 1px solid #ccd0d5;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.fri-log {
+  margin-top: 10px;
+  max-height: 130px;
+  overflow-y: auto;
+  background: #1c1e21;
+  color: #d7dbdf;
+  border-radius: 8px;
+  padding: 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  line-height: 1.45;
+}
+.fri-log-line { white-space: pre-wrap; word-break: break-word; }
+
+.fri-disclaimer {
+  margin-top: 10px;
+  color: #8a8d91;
+  font-size: 10px;
+  line-height: 1.4;
+}

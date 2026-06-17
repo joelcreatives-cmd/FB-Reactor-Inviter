@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "FB Page Reactor Inviter",
+  "version": "1.1.0",
+  "description": "Bulk-invite people who reacted to your Facebook Page's posts to like your Page, with human-like pacing and safety caps.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.facebook.com/*", "https://web.facebook.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.facebook.com/*", "https://web.facebook.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Reactor Inviter"
+  }
+}
